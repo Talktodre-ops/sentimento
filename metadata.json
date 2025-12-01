@@ -1,0 +1,5 @@
+{
+  "name": "Sentimento - Customer Insight Dashboard",
+  "description": "A powerful customer sentiment analysis dashboard that transforms raw review text into actionable insights using Gemini 1.5 Pro with Thinking Mode. Features interactive charts, word clouds, and an AI chatbot assistant.",
+  "requestFramePermissions": []
+}
